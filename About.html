@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-gray-100">
+        <nav class="bg-gray-800 p-4">
+            <div class="container mx-auto flex justify-between items-center">
+                <a href="#" class="text-white font-bold text-lg">My Site</a>
+                <button id="menu-btn" class="md:hidden text-white text-2xl fucos:outline-none">☰</button>
+                <div id="menu" class="hidden md:flex space-x-6">
+                    <a href="Home.html" class="text-white">Home</a>
+                    <a href="About.html" class="text-white">About</a>
+                    <a href="Sercvice.html" class="text-white">Services</a>
+                    <a href="Contact.html" class="text-white">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container mx-auto p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+                 <h2 class="text-2x1 font-bold mb-4">Jacky S.Recarte</h2>
+                 <p class="mb-4">I'm an only child ,not good at anything just living the life.</p>
+                    <button class="bg-blue-500 text-white px-4 py-2 rounded">Click Me</button>
+              </div>
+              <div class="flex justify-center">
+                   
+            </div>
+        </div>
+
+<script>
+        const menuBtn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+    
+        menuBtn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+
+    </body>
+</html>
+
